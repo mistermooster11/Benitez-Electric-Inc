@@ -770,27 +770,11 @@
   align-items: stretch;
 }
 
-/* ── Left col: image bg, form ── */
+/* ── Left col: flat accent bg, form ── */
 .cta-form__left {
-  background-image: url("/images/equipment-1.jpg");
-  background-size: cover;
-  background-position: center center;
+  background-color: var(--color-accent);
   padding: 50px;
   position: relative;
-}
-
-/* Dark overlay so form text stays readable */
-.cta-form__left::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-color: rgba(2, 87, 151, 0.82);
-  z-index: 0;
-}
-
-.cta-form__left > * {
-  position: relative;
-  z-index: 1;
 }
 
 /* Inset zigzag border frame, 4px from edge */
