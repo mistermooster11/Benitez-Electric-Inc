@@ -20,7 +20,7 @@ export const navItems: NavItem[] = [
     ],
   },
   { label: "About", href: "/about-us" },
-  { label: "Blog", href: "/blog-unclogme" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact-us" },
 ];
 
@@ -32,7 +32,7 @@ export const quickLinks: FooterLink[] = [
   { label: "About", href: "/about-us" },
   { label: "Services", href: "/services-page" },
   { label: "FAQ", href: "/faq" },
-  { label: "Blog", href: "/blog-unclogme" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact-us" },
 ];
 
