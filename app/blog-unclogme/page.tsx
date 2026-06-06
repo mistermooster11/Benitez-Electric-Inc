@@ -17,6 +17,7 @@ export default function BlogPage() {
       <PageHeroSection
         title="Blog"
         subtitle="Electrical tips, homeowner guides, and industry insights from the Benitez Electric team."
+        bgImage="/images/equipment-3.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Blog" },

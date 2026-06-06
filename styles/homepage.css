@@ -744,7 +744,7 @@
 /* ─── CTA FORM SECTION ───────────────────────────── */
 .cta-form {
   position: relative;
-  background-image: url("/images/cta-bg.png");
+  background-image: url("/images/cta-bg-elec.jpg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -770,11 +770,27 @@
   align-items: stretch;
 }
 
-/* ── Left col: orange bg, form ── */
+/* ── Left col: image bg, form ── */
 .cta-form__left {
-  background-color: var(--color-accent);
+  background-image: url("/images/equipment-1.jpg");
+  background-size: cover;
+  background-position: center center;
   padding: 50px;
   position: relative;
+}
+
+/* Dark overlay so form text stays readable */
+.cta-form__left::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(2, 87, 151, 0.82);
+  z-index: 0;
+}
+
+.cta-form__left > * {
+  position: relative;
+  z-index: 1;
 }
 
 /* Inset zigzag border frame, 4px from edge */
@@ -1173,7 +1189,7 @@
 .need-services {
   position: relative;
   background-color: var(--color-secondary);
-  background-image: url('/images/need-services-bg.png');
+  background-image: url('/images/need-services-bg-elec.jpg');
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;

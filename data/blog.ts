@@ -13,7 +13,7 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     slug: "/2026/06/01/do-i-need-a-200-amp-panel-upgrade/",
-    image: "/images/blog-3.png",
+    image: "/images/blog-elec-1.jpg",
     date: "01",
     monthYear: "Jun '26",
     category: "Electrical Tips",
@@ -24,7 +24,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "/2026/05/15/level-1-vs-level-2-ev-charger/",
-    image: "/images/blog-2.png",
+    image: "/images/blog-elec-2.jpg",
     date: "15",
     monthYear: "May '26",
     category: "EV Charging",
@@ -35,7 +35,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "/2026/04/20/5-signs-outdated-wiring/",
-    image: "/images/blog-2.png",
+    image: "/images/equipment-3.jpg",
     date: "20",
     monthYear: "Apr '26",
     category: "Home Safety",

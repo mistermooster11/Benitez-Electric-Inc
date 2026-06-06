@@ -20,6 +20,7 @@ export default function CommercialElectricalPage() {
       <PageHeroSection
         title="Commercial & Industrial Electrical"
         subtitle="Full-service commercial and industrial electrical contracting throughout Palm Beach County — from new tenant buildouts to panel replacements and code compliance work."
+        bgImage="/images/masthead-commercial.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },

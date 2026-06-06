@@ -20,6 +20,7 @@ export default function PreventativeMaintenancePage() {
       <PageHeroSection
         title="Preventative Maintenance"
         subtitle="Scheduled electrical maintenance plans for homes and businesses across Palm Beach County — catch small problems before they become expensive emergencies."
+        bgImage="/images/masthead-maintenance.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },

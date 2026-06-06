@@ -12,12 +12,16 @@ interface PageHeroSectionProps {
   title: string;
   subtitle?: string;
   breadcrumbs?: Breadcrumb[];
+  /** Optional unique background image URL (e.g. "/images/masthead-panel.jpg").
+   *  Falls back to the CSS default when omitted. */
+  bgImage?: string;
 }
 
 export default function PageHeroSection({
   title,
   subtitle,
   breadcrumbs,
+  bgImage,
 }: PageHeroSectionProps) {
   const innerRef = useRef<HTMLDivElement>(null);
 
@@ -41,8 +45,12 @@ export default function PageHeroSection({
     };
   }, []);
 
+  const sectionStyle = bgImage
+    ? ({ "--page-hero-bg": `url(${bgImage})` } as React.CSSProperties)
+    : undefined;
+
   return (
-    <section className="page-hero">
+    <section className="page-hero" style={sectionStyle}>
       <div className="page-hero__inner" ref={innerRef}>
         {breadcrumbs && breadcrumbs.length > 0 && (
           <nav className="page-hero__breadcrumb" aria-label="Breadcrumb">

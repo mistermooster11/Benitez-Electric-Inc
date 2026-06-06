@@ -50,4 +50,17 @@ export const pricingCards: PricingCard[] = [
     description:
       "Older homes and growing power needs call for a 200-amp service panel. We handle the full installation — demo, installation, and final inspection sign-off.\n\nPrice varies by home size and panel location.",
   },
+  {
+    price: 149,
+    note: "Available 24/7 — no after-hours surcharge.",
+    title: "Emergency Electrical Call",
+    features: [
+      "Same-day / after-hours response",
+      "Diagnosis included",
+      "Breaker & panel emergency repairs",
+      "Storm damage & power restoration",
+    ],
+    description:
+      "When your power goes out or something sparks, we respond fast — nights, weekends, and holidays at no extra charge.\n\nDiagnostic fee applies toward repair cost.",
+  },
 ];

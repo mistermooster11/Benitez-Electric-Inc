@@ -19,6 +19,7 @@ export default function EmergencyElectricalPage() {
       <PageHeroSection
         title="Emergency Electrical Service"
         subtitle="24/7 emergency electrician serving all of Palm Beach County — licensed, available now, and never an extra charge for after-hours calls."
+        bgImage="/images/masthead-emergency.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },

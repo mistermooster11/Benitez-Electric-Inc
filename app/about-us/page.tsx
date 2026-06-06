@@ -20,6 +20,7 @@ export default function AboutPage() {
       <PageHeroSection
         title="About Us"
         subtitle="Family-owned Master Electrician serving Palm Beach County since 2022 — licensed, insured, and built on 12+ years of hands-on electrical experience."
+        bgImage="/images/masthead-about.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "About Us" },

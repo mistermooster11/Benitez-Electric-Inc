@@ -20,6 +20,7 @@ export default function EvChargerPage() {
       <PageHeroSection
         title="EV Charger Installation"
         subtitle="Level 2 home EV charger installations throughout Palm Beach County — dedicated 240V circuit, permit included, inspections passed."
+        bgImage="/images/masthead-ev.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },

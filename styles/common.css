@@ -354,7 +354,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/wp-assets/Title-Background-Image-scaled.webp");
+  background-image: var(--page-hero-bg, url("/images/masthead-about.jpg"));
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;

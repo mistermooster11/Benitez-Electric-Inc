@@ -16,6 +16,7 @@ export default function ContactPage() {
       <PageHeroSection
         title="Contact Us"
         subtitle="Available 24/7 — no extra charge for emergency calls. Fill out the form or call us directly at (786) 721-4030."
+        bgImage="/images/masthead-contact.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact" },

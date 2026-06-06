@@ -20,6 +20,7 @@ export default function ResidentialRewiringPage() {
       <PageHeroSection
         title="Residential Rewiring"
         subtitle="Safe, code-compliant whole-home and partial rewiring for homes across Palm Beach County — licensed, insured, and permit-ready."
+        bgImage="/images/service-3.webp"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },

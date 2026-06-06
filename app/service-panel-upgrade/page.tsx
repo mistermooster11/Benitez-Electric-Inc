@@ -20,6 +20,7 @@ export default function ServicePanelUpgradePage() {
       <PageHeroSection
         title="Service Panel Upgrade"
         subtitle="200-amp panel upgrades for homes and businesses across Palm Beach County — fully permitted, licensed, and inspection-approved."
+        bgImage="/images/service-1.png"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },

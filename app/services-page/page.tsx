@@ -18,6 +18,7 @@ export default function ServicesPage() {
       <PageHeroSection
         title="Our Services"
         subtitle="Licensed electrical services for homes, businesses, and industrial facilities across Palm Beach County — permitted, insured, and inspection-approved."
+        bgImage="/images/masthead-services.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services" },

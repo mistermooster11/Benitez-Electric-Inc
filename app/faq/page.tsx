@@ -17,6 +17,7 @@ export default function FAQPage() {
       <PageHeroSection
         title="Frequently Asked Questions"
         subtitle="Common questions about our electrical services, licensing, permits, and service area in Palm Beach County."
+        bgImage="/images/equipment-2.jpg"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "FAQ" },

@@ -20,6 +20,7 @@ export default function StandbyGeneratorsPage() {
       <PageHeroSection
         title="Standby Generator Installation"
         subtitle="Whole-home and commercial standby generator systems throughout Palm Beach County — automatic transfer switches, permits, and inspections included."
+        bgImage="/images/service-4.webp"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Services", href: "/services-page/" },
